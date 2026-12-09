@@ -1,0 +1,343 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: calc(100% - 64px);
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+/* ШАПКА */
+header {
+    background-color: white;
+    padding: 20px 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.header-start {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.burger-btn,
+.mobile-search-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.burger-btn img,
+.mobile-search-btn img {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    transition: 0.3s;
+}
+
+.logo:hover {
+    opacity: 0.7;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-nav a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: rgb(34, 34, 34);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.header-nav a img {
+    width: 14px;
+    height: 14px;
+    transition: 0.3s;
+}
+
+.header-nav a:hover {
+    color: rgb(110, 110, 110);
+    transform: translateY(-1px);
+}
+
+.header-nav a:hover img {
+    transform: rotate(180deg);
+}
+
+.header-search {
+    flex: 1;
+    max-width: 540px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: rgb(240, 240, 240);
+    padding: 12px 18px;
+    border-radius: 40px;
+    transition: 0.3s;
+}
+
+.header-search:hover {
+    background-color: rgb(230, 230, 230);
+}
+
+.header-search img {
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
+.header-search input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 15px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.header-actions a {
+    display: block;
+    transition: 0.3s;
+}
+
+.header-actions a img {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.header-actions a:hover {
+    transform: scale(1.15);
+}
+
+/* HERO СЕКЦИЯ */
+.hero {
+    background-color: rgb(242, 240, 241);
+    overflow: hidden;
+}
+
+.hero-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.hero-content {
+    width: calc(52% - 12px);
+    max-width: 600px;
+    padding: 64px 0;
+}
+
+.hero-content h1 {
+    font-size: 56px;
+    font-weight: 900;
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    color: rgb(90, 90, 90);
+    font-size: 16px;
+    line-height: 1.45;
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 15px 48px;
+    border-radius: 40px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: rgb(45, 45, 45);
+    transform: translateY(-2px);
+}
+
+.hero-stats {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-top: 44px;
+}
+
+.stat-item strong {
+    display: block;
+    font-size: 36px;
+}
+
+.stat-item span {
+    color: rgb(90, 90, 90);
+    font-size: 14px;
+}
+
+.stat-divider {
+    width: 1px;
+    height: 56px;
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+/* КАРТИНКА МОДЕЛЕЙ И ЗВЕЗДЫ */
+.hero-visual {
+    position: relative;
+    width: calc(48% - 12px);
+    align-self: flex-end;
+}
+
+.hero-photo {
+    width: 100%;
+    height: 620px;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+
+.star-big,
+.star-small {
+    position: absolute;
+    display: block;
+    transition: 0.4s;
+}
+
+.star-big {
+    width: 104px;
+    height: 104px;
+    top: 60px;
+    right: 10px;
+}
+
+.star-small {
+    width: 56px;
+    height: 56px;
+    top: 260px;
+    left: 10px;
+}
+
+.hero-visual:hover .star-big,
+.hero-visual:hover .star-small {
+    transform: rotate(15deg) scale(1.1);
+}
+
+/* АДАПТИВ ПОД ТЕЛЕФОН */
+@media (max-width: 900px) {
+    .header-nav,
+    .header-search {
+        display: none;
+    }
+
+    .burger-btn,
+    .mobile-search-btn {
+        display: block;
+    }
+
+    .hero-inner {
+        flex-direction: column;
+    }
+
+    .hero-content,
+    .hero-visual {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content {
+        padding: 40px 0 0;
+    }
+
+    .hero-photo {
+        height: 440px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: calc(100% - 32px);
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-btn {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+
+    .hero-stats {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px 24px;
+        margin-top: 28px;
+    }
+
+    .stat-item strong {
+        font-size: 24px;
+    }
+
+    .stat-item span {
+        font-size: 12px;
+    }
+
+    .hide-mobile {
+        display: none;
+    }
+
+    .stat-last {
+        width: 100%;
+        text-align: center;
+    }
+
+    .star-big {
+        width: 76px;
+        height: 76px;
+        top: 30px;
+    }
+
+    .star-small {
+        width: 44px;
+        height: 44px;
+        top: 140px;
+    }
+}

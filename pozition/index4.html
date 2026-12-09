@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+    <!-- ТЕМНЫЙ ФОН ДЛЯ БОКОВОГО МЕНЮ И КОРЗИНЫ -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- БОКОВАЯ ПАНЕЛЬ МЕНЮ (ВЫЕЗЖАЕТ СЛЕВА) -->
+    <aside class="side-drawer" id="sideDrawer">
+        <div class="drawer-top">
+            <span class="logo">SHOP.CO</span>
+            <button class="close-btn" id="closeDrawerBtn">✕</button>
+        </div>
+        <nav class="drawer-nav">
+            <a href="#shop">Shop</a>
+            <a href="#sale">On Sale</a>
+            <a href="#arrivals">New Arrivals</a>
+            <a href="#brands">Brands</a>
+            <a href="#profile">My Account</a>
+        </nav>
+    </aside>
+
+    <!-- БОКОВАЯ ПАНЕЛЬ КОРЗИНЫ (ВЫЕЗЖАЕТ СПРАВА) -->
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="drawer-top">
+            <strong>Your Cart (<span id="cartCount">1</span>)</strong>
+            <button class="close-btn" id="closeCartBtn">✕</button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <img src="images/d40da9a3a7234235e66d6695d9d7098fc3289872.png" alt="product">
+                <div class="cart-item-info">
+                    <p class="cart-item-title">T-shirt with Tape Details</p>
+                    <span class="cart-item-price">$120</span>
+                    <div class="qty-controls">
+                        <button class="qty-btn" id="minusQty">-</button>
+                        <span id="itemQty">1</span>
+                        <button class="qty-btn" id="plusQty">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cart-bottom">
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">$120</strong>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Go to Checkout</button>
+        </div>
+    </aside>
+
+    <!-- УВЕДОМЛЕНИЕ ВНИЗУ ЭКРАНА -->
+    <div class="toast" id="toast"></div>
+
+    <header>
+        <div class="header-inner container">
+            <div class="header-start">
+                <!-- Иконка бургер-меню -->
+                <button class="burger-btn" id="burgerBtn" aria-label="Меню">
+                    <img src="images/Vector (1).png" alt="menu">
+                </button>
+
+                <a href="#" class="logo">SHOP.CO</a>
+
+                <nav class="header-nav">
+                    <div class="dropdown-wrap">
+                        <a href="#" class="shop-toggle" id="shopToggle">
+                            Shop
+                            <img src="images/Frame.png" alt="arrow">
+                        </a>
+                        <div class="dropdown-menu" id="shopDropdown">
+                            <a href="#men">Men's Clothes</a>
+                            <a href="#women">Women's Clothes</a>
+                            <a href="#hoodies">Hoodies & Jackets</a>
+                            <a href="#jeans">Jeans & Trousers</a>
+                        </div>
+                    </div>
+                    <a href="#sale">On Sale</a>
+                    <a href="#arrivals">New Arrivals</a>
+                    <a href="#brands">Brands</a>
+                </nav>
+            </div>
+
+            <div class="header-search" id="desktopSearch">
+                <img src="images/Frame (1).png" alt="search">
+                <input type="text" id="searchInput" placeholder="Search for products...">
+            </div>
+
+            <div class="header-actions">
+                <!-- Иконка лупы для телефона -->
+                <button class="mobile-search-btn" id="mobileSearchBtn" aria-label="Поиск">
+                    <img src="images/Frame (1).png" alt="search">
+                </button>
+
+                <!-- Иконка корзины -->
+                <button class="icon-btn" id="cartBtn" aria-label="Корзина">
+                    <img src="images/Frame (2).png" alt="cart">
+                    <span class="badge" id="cartBadge">1</span>
+                </button>
+
+                <!-- Иконка профиля -->
+                <button class="icon-btn" id="profileBtn" aria-label="Профиль">
+                    <img src="images/Vector (2).png" alt="profile">
+                </button>
+            </div>
+        </div>
+
+        <!-- Строка поиска для телефона -->
+        <div class="mobile-search-bar container" id="mobileSearchBar">
+            <img src="images/Frame (1).png" alt="search">
+            <input type="text" id="mobileSearchInput" placeholder="Search for products...">
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-inner container">
+                <div class="hero-content">
+                    <h1>FIND CLOTHES THAT MATCHES YOUR STYLE</h1>
+                    <p class="hero-text">
+                        Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality and cater to your sense of style.
+                    </p>
+                    <a href="#stats" class="hero-btn" id="shopNowBtn">Shop Now</a>
+
+                    <div class="hero-stats" id="stats">
+                        <div class="stat-item">
+                            <strong>200+</strong>
+                            <span>International Brands</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <strong>2,000+</strong>
+                            <span>High-Quality Products</span>
+                        </div>
+                        <div class="stat-divider hide-mobile"></div>
+                        <div class="stat-item stat-last">
+                            <strong>30,000+</strong>
+                            <span>Happy Customers</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <!-- Большая звезда -->
+                    <img class="star-big" src="images/Vector.png" alt="star">
+                    <!-- Маленькая звезда -->
+                    <img class="star-small" src="images/Vector (3).png" alt="star">
+                    <!-- Главное фото моделей -->
+                    <img class="hero-photo" src="images/b26fea69ccfd8aa5825862cdb9604a4fb4930464.jpg" alt="Models">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js.js"></script>
+</body>
+</html>
